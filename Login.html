@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login – FIS Facility Portal</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<div class="split-container">
+
+  <div class="left-panel">
+    <div class="form-wrapper">
+      <h2 class="form-title">Login</h2>
+      <p class="form-sub">Enter your account credentials to continue</p>
+
+      <form id="loginForm" novalidate>
+
+        <div class="field-group">
+          <label for="username">Username</label>
+          <div class="input-wrap">
+            <span class="input-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+              </svg>
+            </span>
+            <input type="text" id="username" name="username"
+                   placeholder="Enter your username" autocomplete="username"/>
+          </div>
+          <span class="err-msg" id="usernameErr"></span>
+        </div>
+
+        <div class="field-group">
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <span class="input-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="11" width="18" height="11" rx="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+            </span>
+            <input type="password" id="password" name="password"
+                   placeholder="Enter your password" autocomplete="current-password"/>
+            <button type="button" class="toggle-pw" onclick="togglePw('password','eyeLogin')" aria-label="Toggle password">
+              <svg id="eyeLogin" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </button>
+          </div>
+          <span class="err-msg" id="passwordErr"></span>
+          <div class="pw-conditions" id="loginPwConditions">
+            <p class="pw-conditions-title">Password must contain:</p>
+            <ul class="pw-cond-list">
+              <li class="pw-cond-item" id="l_len"><span class="cond-icon">○</span> At least 8 characters</li>
+              <li class="pw-cond-item" id="l_upper"><span class="cond-icon">○</span> One uppercase letter (A–Z)</li>
+              <li class="pw-cond-item" id="l_lower"><span class="cond-icon">○</span> One lowercase letter (a–z)</li>
+              <li class="pw-cond-item" id="l_num"><span class="cond-icon">○</span> One number (0–9)</li>
+              <li class="pw-cond-item" id="l_special"><span class="cond-icon">○</span> One special character (@$!%*?&amp;_#…)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="forgot-row">
+          <a href="Forgotpassword .html" class="forgot-link">Forgot Password?</a>
+        </div>
+
+        <button type="submit" class="btn-primary" id="loginBtn">
+          <span class="btn-label">Login</span>
+          <span class="btn-arrow">→</span>
+        </button>
+      </form>
+
+      <p class="switch-text">Don't have an account?
+        <a href="Signup.html" class="switch-link">Click here to Register</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="right-panel">
+
+    <div class="rp-deco-ring r1"></div>
+    <div class="rp-deco-ring r2"></div>
+    <div class="rp-deco-ring r3"></div>
+
+    <div class="rp-dot d1"></div>
+    <div class="rp-dot d2"></div>
+    <div class="rp-dot d3"></div>
+    <div class="rp-dot d4"></div>
+    <div class="rp-dot d5"></div>
+    <div class="rp-line-accent la1"></div>
+    <div class="rp-line-accent la2"></div>
+
+    <div class="rp-content">
+      <p class="rp-welcome-label">Welcome to</p>
+      <h1 class="rp-headline">
+        FIS<br/>
+        <span class="rp-accent">Facility Portal</span>
+      </h1>
+    </div>
+  </div>
+
+</div>
+
+<script src="type.js"></script>
+</body>
+</html>

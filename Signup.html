@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register – FIS Facility Portal</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<div class="split-container signup-layout">
+
+  <div class="right-panel">
+    <div class="rp-deco-ring r1"></div>
+    <div class="rp-deco-ring r2"></div>
+    <div class="rp-deco-ring r3"></div>
+    <div class="rp-dot d1"></div>
+    <div class="rp-dot d2"></div>
+    <div class="rp-dot d3"></div>
+    <div class="rp-dot d4"></div>
+    <div class="rp-dot d5"></div>
+    <div class="rp-line-accent la1"></div>
+    <div class="rp-line-accent la2"></div>
+
+    <div class="rp-content">
+      <p class="rp-welcome-label">Welcome to</p>
+      <h1 class="rp-headline">
+        FIS<br/>
+        <span class="rp-accent">Facility Portal</span>
+      </h1>
+    </div>
+  </div>
+
+  <div class="left-panel">
+    <div class="form-wrapper signup-wrapper">
+      <h2 class="form-title">Create Account</h2>
+      <p class="form-sub">Fill in your details to get started</p>
+
+      <form id="signupForm" novalidate>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="firstName">First Name</label>
+            <div class="input-wrap">
+              <span class="input-icon">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="8" r="4"/>
+                  <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+                </svg>
+              </span>
+              <input type="text" id="firstName" placeholder="First name" autocomplete="given-name"/>
+            </div>
+            <span class="err-msg" id="firstNameErr"></span>
+          </div>
+          <div class="field-group">
+            <label for="lastName">Last Name</label>
+            <div class="input-wrap">
+              <span class="input-icon">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="8" r="4"/>
+                  <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+                </svg>
+              </span>
+              <input type="text" id="lastName" placeholder="Last name" autocomplete="family-name"/>
+            </div>
+            <span class="err-msg" id="lastNameErr"></span>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="email">Email Address</label>
+          <div class="input-wrap">
+            <span class="input-icon">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-10 7L2 7"/>
+              </svg>
+            </span>
+            <input type="email" id="email" placeholder="name@gmail.com or name@fis.global" autocomplete="email"/>
+          </div>
+          <span class="err-msg" id="emailErr"></span>
+        </div>
+
+        <div class="field-group">
+          <label for="newUsername">Username</label>
+          <div class="input-wrap">
+            <span class="input-icon">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+            </span>
+            <input type="text" id="newUsername" placeholder="Choose a username" autocomplete="username"/>
+          </div>
+          <span class="err-msg" id="newUsernameErr"></span>
+        </div>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="newPassword">Password</label>
+            <div class="input-wrap">
+              <span class="input-icon">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="11" width="18" height="11" rx="2"/>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                </svg>
+              </span>
+              <input type="password" id="newPassword" placeholder="Create password" autocomplete="new-password"/>
+              <button type="button" class="toggle-pw" onclick="togglePw('newPassword','eyeNew')" aria-label="Toggle">
+                <svg id="eyeNew" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </button>
+            </div>
+            <span class="err-msg" id="newPasswordErr"></span>
+          </div>
+          <div class="field-group">
+            <label for="confirmPassword">Confirm Password</label>
+            <div class="input-wrap">
+              <span class="input-icon">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="11" width="18" height="11" rx="2"/>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                </svg>
+              </span>
+              <input type="password" id="confirmPassword" placeholder="Confirm password" autocomplete="new-password"/>
+              <button type="button" class="toggle-pw" onclick="togglePw('confirmPassword','eyeConfirm')" aria-label="Toggle">
+                <svg id="eyeConfirm" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </button>
+            </div>
+            <span class="err-msg" id="confirmPasswordErr"></span>
+          </div>
+        </div>
+
+        <div class="pw-conditions visible" id="signupPwConditions">
+          <p class="pw-conditions-title">Password must contain:</p>
+          <ul class="pw-cond-list">
+            <li class="pw-cond-item" id="s_len"><span class="cond-icon">○</span> At least 8 characters</li>
+            <li class="pw-cond-item" id="s_upper"><span class="cond-icon">○</span> One uppercase letter (A–Z)</li>
+            <li class="pw-cond-item" id="s_lower"><span class="cond-icon">○</span> One lowercase letter (a–z)</li>
+            <li class="pw-cond-item" id="s_num"><span class="cond-icon">○</span> One number (0–9)</li>
+            <li class="pw-cond-item" id="s_special"><span class="cond-icon">○</span> One special character (@$!%*?&amp;_#…)</li>
+          </ul>
+        </div>
+
+        <div class="strength-bar-wrap"><div class="strength-bar" id="strengthBar"></div></div>
+        <p class="strength-label" id="strengthLabel"></p>
+
+        <div class="checkbox-group">
+          <label class="custom-checkbox">
+            <input type="checkbox" id="terms"/>
+            <span class="checkmark"></span>
+            <span class="checkbox-label">I accept all
+              <a href="#" class="switch-link">Terms &amp; Conditions</a> and
+              <a href="#" class="switch-link">Privacy Policy</a>
+            </span>
+          </label>
+          <span class="err-msg" id="termsErr"></span>
+        </div>
+
+        <button type="submit" class="btn-primary" id="registerBtn">
+          <span class="btn-label">Create Account</span>
+          <span class="btn-arrow">→</span>
+        </button>
+      </form>
+
+      <p class="switch-text">Already have an account?
+        <a href="Login.html" class="switch-link">Click here to Login</a>
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<script src="type.js"></script>
+</body>
+</html>
